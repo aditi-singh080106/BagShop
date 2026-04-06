@@ -20,3 +20,15 @@
     bgcolor:string
     pannlecolor:string
     textcolor:string
+
+
+--------------
+Signup or login  page
+
+--------------
+Routes
+/shop -> shop
+/users/cart -> cart
+/admin -> admin panel
+/owners/products -> show all products
+/owners/admin -> show admin to create products

@@ -1,15 +1,20 @@
 const mongoose = require("mongoose");
 
+
 const productSchema = mongoose.Schema({
-    image:String,
+    image:Buffer,
     name:String,
     price:Number,
     discount:{
-
+        type:Number,
+        default:0
     },
     bgcolor:String,
     panelcolor:String,
-    textcolorl:String
+    textcolorl:{
+        type:String,
+        default:"#fff"
+    }
 });
 
 module.exports = mongoose.model("product", productSchema);

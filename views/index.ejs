@@ -1,0 +1,34 @@
+
+    <!-- <%- include("./partials/header") %> -->
+    <% if(error.length > 0 ){ %>
+    <div class="absolute top-5 lefft-1/2 -translate-x-1/2 -translate-y-1/2 p-3 rounded-md bg-red-500 ">
+        <span class="inline-block mt-1 mb-1 text-white "> <%= error %> </span>        
+    </div>
+    <% } %>
+     <div class="w-full h-screen flex px-20">
+        <div class="w-1/2 flex items-center justify-center h-screen">
+            <div class="w-full px-32">
+                <h3 class="text-4xl">Welcome to <span class="text-2xl font-semibold">Scatch</span></h3>
+                <h4 class="text-2xl mb-5">Create your account</h4>
+                <form action="/users/register" method="post" autocomplete="off">
+                    <input type="text" class="bg-zinc-100 block w-full px-3 py-2 border  rounded-md mb-3 border-zinc-300" placeholder="Full Name" name="fullname">
+                    <input type="email" class="bg-zinc-100 block w-full px-3 py-2 border  rounded-md mb-3 border-zinc-300" placeholder="Email" name="email">
+                    <input type="password" class="bg-zinc-100 block w-full px-3 py-2 border  rounded-md mb-3 border-zinc-300" placeholder="Password" name="password">
+                    <input type="submit" class="bg-blue-500 text-white py-3 px-5 rounded-full mt-3 hover:bg-blue-600">Create My Account</input>
+                </form>
+            </div>
+        </div>
+
+        <div class="w-1/2 flex items-center justify-center h-screen">
+            <div class="w-full px-32">
+                <h4 class="text-2xl mb-5 capitalize">Login to your account </h4>
+                <form action="/users/login" method="post" autocomplete="off">
+                    <input type="email" class="bg-zinc-100 block w-full px-3 py-2 border  rounded-md mb-3 border-zinc-300" placeholder="Email" name="email">
+                    <input type="password" class="bg-zinc-100 block w-full px-3 py-2 border  rounded-md mb-3 border-zinc-300" placeholder="Password" name="password">
+                    <input type="submit" class="bg-blue-500 text-white py-3 px-5 rounded-full mt-3 hover:bg-blue-600">Login</input>
+
+            </div>
+
+        </div>
+     </div>
+    <!-- <%- include("./partials/footer") %> -->
